@@ -3,6 +3,6 @@
   "buildCommand": "npm run build",
   "outputDirectory": ".next",
   "env": {
-    "ANTHROPIC_API_KEY": "@anthropic-api-key"
+    "OPENROUTER_API_KEY": "@openrouter-api-key"
   }
 }
