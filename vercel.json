@@ -1,8 +1,5 @@
 {
   "framework": "nextjs",
   "buildCommand": "npm run build",
-  "outputDirectory": ".next",
-  "env": {
-    "OPENROUTER_API_KEY": "@openrouter-api-key"
-  }
+  "outputDirectory": ".next"
 }
